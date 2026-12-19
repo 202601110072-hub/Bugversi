@@ -1,0 +1,62 @@
+[
+  {
+    "id": "seed-1",
+    "category": "attendance",
+    "label": "Attendance Portal",
+    "severity": 9,
+    "complaint": "Stuck at 74.9% even though I literally sat in front of the biometric scanner.",
+    "college": "COEP Tech",
+    "votes": 42,
+    "createdAt": "2026-12-17T14:20:00Z"
+  },
+  {
+    "id": "seed-2",
+    "category": "wifi",
+    "label": "Hostel WiFi",
+    "severity": 10,
+    "complaint": "Only works if I stand on one leg near the third floor window sill.",
+    "college": "VJTI Mumbai",
+    "votes": 58,
+    "createdAt": "2026-12-17T18:45:00Z"
+  },
+  {
+    "id": "seed-3",
+    "category": "lift",
+    "label": "Academic Lift",
+    "severity": 8,
+    "complaint": "Displayed floor 4, then 7, then arrived full with 16 people and a guitar.",
+    "college": "PICT Pune",
+    "votes": 31,
+    "createdAt": "2026-12-18T03:10:00Z"
+  },
+  {
+    "id": "seed-4",
+    "category": "mess",
+    "label": "Mess Food",
+    "severity": 9,
+    "complaint": "Found a hair in the dal and the feedback portal converted my 1 star to 5 stars.",
+    "college": "NIT Nagpur",
+    "votes": 67,
+    "createdAt": "2026-12-18T06:30:00Z"
+  },
+  {
+    "id": "seed-5",
+    "category": "attendance",
+    "label": "Attendance Portal",
+    "severity": 8,
+    "complaint": "Session expired three times while uploading a genuine medical certificate.",
+    "college": "BVCOE Pune",
+    "votes": 24,
+    "createdAt": "2026-12-18T07:15:00Z"
+  },
+  {
+    "id": "seed-6",
+    "category": "wifi",
+    "label": "Hostel WiFi",
+    "severity": 9,
+    "complaint": "Lecture download hit 99% at 11:58 PM and stayed there until morning.",
+    "college": "SPIT Mumbai",
+    "votes": 39,
+    "createdAt": "2026-12-18T08:05:00Z"
+  }
+]

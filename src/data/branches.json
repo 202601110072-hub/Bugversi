@@ -1,0 +1,18 @@
+{
+  "branches": [
+    { "id": "comp", "label": "Computer Engineering" },
+    { "id": "it", "label": "Information Technology" },
+    { "id": "aiml", "label": "AI & Machine Learning" },
+    { "id": "entc", "label": "E&TC Engineering" },
+    { "id": "mech", "label": "Mechanical Engineering" },
+    { "id": "civil", "label": "Civil Engineering" },
+    { "id": "chem", "label": "Chemical Engineering" },
+    { "id": "ds", "label": "Data Science" }
+  ],
+  "years": [
+    { "id": "FE", "label": "First Year (FE)" },
+    { "id": "SE", "label": "Second Year (SE)" },
+    { "id": "TE", "label": "Third Year (TE)" },
+    { "id": "BE", "label": "Final Year (BE)" }
+  ]
+}

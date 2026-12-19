@@ -1,0 +1,6 @@
+{
+  "name": "BugVersity",
+  "description": "A 3D twilight engineering campus where classic B.Tech frustrations power the world back to life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
